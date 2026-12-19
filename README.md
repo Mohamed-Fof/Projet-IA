@@ -1,6 +1,6 @@
 # Flaunt — stratégie fao pour le tournoi Prolog
 
-Projet d’intelligence artificielle en L2 MIASHS à l’Université Grenoble Alpes, avril 2025. Équipe fao : FOFANA Mohamed, FALL Abdu, OUSSEYNOU Diagne (graphie du rapport).
+Projet programmation logique en L2 MIASHS à l’Université Grenoble Alpes, avril 2025. Équipe fao : FOFANA Mohamed, FALL Abdu, OUSSEYNOU Diagne (graphie du rapport).
 
 [Rapport de l’équipe (PDF)](docs/Tournoi_Prolog.pdf) · [Stratégie en Prolog](fao.pl) · [Prolongement proposé en théorie des jeux](docs/theorie-des-jeux.md)
 
